@@ -669,6 +669,7 @@
   <a href="https://github.com/ethan-cur"><img src=".github/avatars/ethan-cur.svg" width="64" height="64" alt="ethan-cur" title="ethan-cur" /></a>
   <a href="https://github.com/poirot1226"><img src=".github/avatars/poirot1226.svg" width="64" height="64" alt="poirot1226" title="poirot1226" /></a>
   <a href="https://github.com/seifip"><img src=".github/avatars/seifip.svg" width="64" height="64" alt="seifip" title="seifip" /></a>
+  <a href="https://github.com/xujinlong76-star"><img src=".github/avatars/xujinlong76-star.svg" width="64" height="64" alt="xujinlong76-star" title="xujinlong76-star" /></a>
   <a href="https://github.com/badjilounes"><img src=".github/avatars/badjilounes.svg" width="64" height="64" alt="badjilounes" title="badjilounes" /></a>
   <a href="https://github.com/jimmysenior"><img src=".github/avatars/jimmysenior.svg" width="64" height="64" alt="jimmysenior" title="jimmysenior" /></a>
   <a href="https://github.com/xwdeshenghuo"><img src=".github/avatars/xwdeshenghuo.svg" width="64" height="64" alt="xwdeshenghuo" title="xwdeshenghuo" /></a>
